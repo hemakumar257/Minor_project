@@ -1,4 +1,6 @@
-# Self-Supervised Digital Twin Modeling of Peripheral Vasculature using PPG signals
+# Self-Supervised Learning (SSL) Framework for PPG Signal Analysis
+
+Self-Supervised Learning (SSL) Framework for PPG Signal Analysis using Multi-Domain Wearable, Clinical, and Synthetic Datasets with MDI-Based Physiological Biomarker Extraction and Comparative Model Evaluation.
 
 ## 📁 Project Structure
 
