@@ -1,0 +1,213 @@
+{
+  "phase_summaries": {
+    "phase_1": {
+      "datasets_found": {
+        "ppg_dalia": {
+          "train": {
+            "samples": 0,
+            "status": "empty"
+          },
+          "val": {
+            "samples": 0,
+            "status": "empty"
+          },
+          "test": {
+            "samples": 0,
+            "status": "empty"
+          }
+        },
+        "wesad": {
+          "train": {
+            "samples": 1767,
+            "window_size": 512,
+            "signal_mean": -3.7894921433336025e-19,
+            "signal_std": 1.0,
+            "labels_unique": 2,
+            "status": "OK"
+          },
+          "val": {
+            "samples": 367,
+            "window_size": 512,
+            "signal_mean": -4.1595549287727252e-19,
+            "signal_std": 1.0,
+            "labels_unique": 2,
+            "status": "OK"
+          },
+          "test": {
+            "samples": 374,
+            "window_size": 512,
+            "signal_mean": -1.1131915353861865e-19,
+            "signal_std": 1.0,
+            "labels_unique": 2,
+            "status": "OK"
+          }
+        },
+        "vitaldb": {
+          "train": {
+            "samples": 762,
+            "window_size": 512,
+            "signal_mean": -3.6879947914467554e-19,
+            "signal_std": 1.0,
+            "labels_unique": 1,
+            "status": "OK"
+          },
+          "val": {
+            "samples": 103,
+            "window_size": 512,
+            "signal_mean": -1.919985206420932e-18,
+            "signal_std": 1.0,
+            "labels_unique": 1,
+            "status": "OK"
+          },
+          "test": {
+            "samples": 133,
+            "window_size": 512,
+            "signal_mean": 6.391086490440868e-19,
+            "signal_std": 1.0,
+            "labels_unique": 1,
+            "status": "OK"
+          }
+        },
+        "bp_assessment": {
+          "train": {
+            "samples": 6,
+            "window_size": 512,
+            "signal_mean": -3.469446951953614e-18,
+            "signal_std": 1.0,
+            "labels_unique": 6,
+            "status": "OK"
+          },
+          "val": {
+            "samples": 2,
+            "window_size": 512,
+            "signal_mean": 1.0408340855860843e-17,
+            "signal_std": 1.0,
+            "labels_unique": 2,
+            "status": "OK"
+          },
+          "test": {
+            "samples": 0,
+            "status": "empty"
+          }
+        },
+        "bidmc": {}
+      },
+      "label_checks": {},
+      "data_quality": {},
+      "issues": [
+        "ppg_dalia train: empty dataset",
+        "ppg_dalia val: empty dataset",
+        "ppg_dalia test: empty dataset",
+        "bp_assessment train: signal-label mismatch!!",
+        "bp_assessment val: signal-label mismatch!!",
+        "bp_assessment test: empty dataset",
+        "bidmc: preprocessed file missing"
+      ]
+    },
+    "phase_3": {
+      "model_check": {
+        "model_exists": true,
+        "parameters": 2430208,
+        "output_shape": [
+          1,
+          256
+        ],
+        "inference_works": true
+      },
+      "issues": []
+    },
+    "phase_4": {
+      "model_check": {
+        "multitask_exists": false,
+        "inference_works": true
+      },
+      "issues": [],
+      "warnings": [
+        "Multitask model not fully trained"
+      ]
+    },
+    "phase_5": {
+      "model_check": {
+        "model_exists": true,
+        "model_size_mb": 0.765233039855957,
+        "state_dict_keys": [
+          "lstm.weight_ih_l0",
+          "lstm.weight_hh_l0",
+          "lstm.bias_ih_l0",
+          "lstm.bias_hh_l0",
+          "lstm.weight_ih_l1",
+          "lstm.weight_hh_l1",
+          "lstm.bias_ih_l1",
+          "lstm.bias_hh_l1",
+          "fc.weight",
+          "fc.bias"
+        ]
+      },
+      "issues": []
+    },
+    "phase_6": {
+      "mdi_stats": {
+        "total_samples": 3514,
+        "mdi_mean": 0.6056492186048854,
+        "mdi_std": 0.10474169717065575,
+        "mdi_range": [
+          0.2041246109096083,
+          0.9311130034732727
+        ]
+      },
+      "issues": []
+    },
+    "phase_7": {
+      "statistics": {
+        "mdi_vs_stress": {
+          "stress_mean": 0.590750836329035,
+          "no_stress_mean": 0.6264378951683931,
+          "t_stat": -10.100877672601769,
+          "p_value": 1.1489170389902081e-23
+        },
+        "mdi_vs_sbp": {
+          "r": -0.055463427140360955,
+          "p_value": 0.8962191474650966
+        },
+        "mdi_vs_dbp": {
+          "r": 0.44315654836146334,
+          "p_value": 0.2714602092436809
+        }
+      },
+      "issues": []
+    },
+    "phase_8": {
+      "metrics": {
+        "Stress Classification": {
+          "f1": 0.3060686015831134,
+          "accuracy": 0.2967914438502674
+        }
+      },
+      "issues": []
+    },
+    "phase_9": {
+      "bidmc_status": "not_preprocessed",
+      "issues": [
+        "BIDMC not preprocessed"
+      ]
+    },
+    "phase_10": {
+      "report_files": {
+        "report.md": "exists",
+        "results/FINAL_REPORT.txt": "exists"
+      },
+      "issues": []
+    }
+  },
+  "critical_issues": [
+    "Phase 1: ppg_dalia train: empty dataset",
+    "Phase 1: ppg_dalia val: empty dataset",
+    "Phase 1: ppg_dalia test: empty dataset",
+    "Phase 1: bp_assessment train: signal-label mismatch!!",
+    "Phase 1: bp_assessment val: signal-label mismatch!!",
+    "Phase 1: bp_assessment test: empty dataset",
+    "Phase 1: bidmc: preprocessed file missing"
+  ],
+  "warnings": [],
+  "recommendations": []
+}

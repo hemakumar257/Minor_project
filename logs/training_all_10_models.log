@@ -1,0 +1,87 @@
+2026-04-13 14:27:43,753 - INFO - ================================================================================
+2026-04-13 14:27:43,753 - INFO - TRAINING ALL 10 MODELS - 50 EPOCHS EACH
+2026-04-13 14:27:43,753 - INFO - Configuration: {'dataset_path': 'data/processed/combined_all_datasets.npy', 'output_dir': 'results/model_comparison', 'train_split': 0.7, 'val_split': 0.15, 'test_split': 0.15, 'random_seed': 42, 'batch_size': 32, 'epochs': 50, 'learning_rate': 0.001, 'device': 'cpu'}
+2026-04-13 14:27:43,753 - INFO - ================================================================================
+2026-04-13 14:27:43,754 - INFO - Starting training pipeline...
+2026-04-13 14:27:43,754 - INFO - 
+[1/6] Loading data...
+2026-04-13 14:27:44,006 - INFO - Loaded signals: (47122, 512)
+2026-04-13 14:27:44,037 - INFO - 
+[2/6] Creating labels...
+2026-04-13 14:27:44,074 - INFO - Class distribution - Class 0: 23561, Class 1: 23561
+2026-04-13 14:27:44,074 - INFO - 
+[3/6] Splitting data (Train: 70%, Val: 15%, Test: 15%)...
+2026-04-13 14:27:44,215 - INFO - Train: (32984, 512), Val: (7069, 512), Test: (7069, 512)
+2026-04-13 14:27:44,216 - INFO - 
+[4/6] Normalizing data...
+2026-04-13 14:27:44,551 - INFO - Normalization complete
+2026-04-13 14:27:44,571 - INFO - 
+[5/6] Training 10 models...
+2026-04-13 14:27:46,785 - INFO - 
+Training ResNet1D...
+2026-04-13 14:27:46,808 - ERROR - Error training ResNet1D: mat1 and mat2 shapes cannot be multiplied (32x512 and 1x256)
+2026-04-13 14:27:46,859 - ERROR - Traceback (most recent call last):
+  File "C:\Users\annam\OneDrive\Desktop\PPG\train_all_10_models.py", line 388, in main
+    if trainer.train(train_loader, val_loader):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\OneDrive\Desktop\PPG\train_all_10_models.py", line 266, in train
+    train_loss, train_acc = self.train_epoch(train_loader, criterion, optimizer)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\OneDrive\Desktop\PPG\train_all_10_models.py", line 226, in train_epoch
+    outputs = self.model(X)
+              ^^^^^^^^^^^^^
+  File "C:\Users\annam\scoop\apps\python\current\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\scoop\apps\python\current\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\OneDrive\Desktop\PPG\train_all_10_models.py", line 92, in forward
+    x = self.relu(self.bn1(self.fc1(x)))
+                           ^^^^^^^^^^^
+  File "C:\Users\annam\scoop\apps\python\current\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\scoop\apps\python\current\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\scoop\apps\python\current\Lib\site-packages\torch\nn\modules\linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (32x512 and 1x256)
+
+2026-04-13 14:27:46,859 - INFO - 
+Training LSTM...
+2026-04-13 14:39:25,535 - INFO - ================================================================================
+2026-04-13 14:39:25,535 - INFO - COMPREHENSIVE 10-MODEL TRAINING PIPELINE
+2026-04-13 14:39:25,535 - INFO - ================================================================================
+2026-04-13 14:39:25,535 - INFO - Config: 50 epochs, Device: cpu
+2026-04-13 14:39:25,535 - INFO - 
+STEP 1: Loading data...
+2026-04-13 14:39:25,588 - INFO - Loaded signals: (47122, 512)
+2026-04-13 14:39:25,622 - INFO - Data validation OK - No NaN/Inf values
+2026-04-13 14:39:25,622 - INFO - 
+STEP 2: Creating labels (no leakage)...
+2026-04-13 14:39:25,657 - INFO - Labels: Class 0: 23561, Class 1: 23561
+2026-04-13 14:39:25,657 - INFO - 
+STEP 3: Splitting data (80/20 train/test, random_seed=42)...
+2026-04-13 14:39:25,713 - INFO - Train: (37697, 512), Test: (9425, 512)
+2026-04-13 14:39:25,713 - INFO - Train labels: 0=18848, 1=18849
+2026-04-13 14:39:25,713 - INFO - Test labels: 0=4713, 1=4712
+2026-04-13 14:39:25,713 - INFO - 
+STEP 4: Normalizing data (fit on train only, NO LEAKAGE)...
+2026-04-13 14:39:25,949 - INFO - Normalization complete
+2026-04-13 14:39:25,950 - INFO - 
+STEP 5: Preparing dataloaders...
+2026-04-13 14:39:25,992 - INFO - 
+STEP 6: Training deep learning models (6 models)...
+2026-04-13 14:39:27,791 - INFO - Training ResNet1D for 50 epochs
+2026-04-13 14:47:45,347 - INFO - Epoch 10/50 | Loss: 0.1270/0.1129 | Acc: 0.946/0.950
+2026-04-13 15:11:34,539 - INFO - Epoch 20/50 | Loss: 0.0910/0.3080 | Acc: 0.962/0.887
+2026-04-13 15:43:58,951 - INFO - Epoch 30/50 | Loss: 0.0614/0.0877 | Acc: 0.975/0.964
+2026-04-13 15:59:42,152 - INFO - Epoch 40/50 | Loss: 0.0438/0.0938 | Acc: 0.983/0.963
+2026-04-13 17:00:36,999 - INFO - Epoch 50/50 | Loss: 0.0326/0.0763 | Acc: 0.989/0.970
+2026-04-13 17:00:36,999 - INFO - Completed ResNet1D! Best val loss: 0.0725
+2026-04-13 17:00:40,197 - INFO - Results ResNet1D: Acc=0.9699
+2026-04-13 17:00:40,213 - INFO - Training LSTM for 50 epochs
+2026-04-13 17:15:24,202 - INFO - Epoch 10/50 | Loss: 0.5270/0.5331 | Acc: 0.739/0.736

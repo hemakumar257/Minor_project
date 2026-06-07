@@ -1,0 +1,42 @@
+{
+  "aligned_samples": 47122,
+  "embeddings_shape": [
+    47122,
+    64
+  ],
+  "mdi_shape": [
+    47122
+  ],
+  "datasets": {
+    "vitaldb": {
+      "windows": 1480,
+      "comment": "Vital signs database"
+    },
+    "synthetic": {
+      "windows": 37000,
+      "comment": "Generated PPG"
+    },
+    "ieee": {
+      "windows": 2380,
+      "comment": "BIDMC clean signals"
+    },
+    "ppg_dalia": {
+      "windows": 1792,
+      "comment": "Field study data"
+    },
+    "wesad": {
+      "windows": 4470,
+      "comment": "Stress detection (with labels)"
+    }
+  },
+  "checks": {
+    "equal_lengths": true,
+    "nan_embeddings": 0,
+    "nan_mdi": 0,
+    "unique_global_idx": true
+  },
+  "artifacts": {
+    "aligned_embeddings": "data/processed/aligned_embeddings.npy",
+    "aligned_mdi_csv": "results/aligned_mdi.csv"
+  }
+}

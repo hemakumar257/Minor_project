@@ -1,0 +1,199 @@
+{
+  "comment": "Model Comparison Framework Configuration - Edit as needed",
+  
+  "DATASET_CONFIGURATION": {
+    "dataset_path": "data/processed/all_ppg_ssl.npy",
+    "dataset_shape_notes": "[N_samples, 512] - preprocessed PPG signals",
+    "encoder_path": "models/ssl_encoder_best.pt",
+    "encoder_type": "CNN-based SSL encoder",
+    "embedding_dimension": 64,
+    "comment": "Embedding dimension should match encoder output"
+  },
+  
+  "OUTPUT_CONFIGURATION": {
+    "output_directory": "results/model_comparison",
+    "create_plots": true,
+    "save_models": false,
+    "log_level": "INFO",
+    "log_file": "logs/model_comparison.log"
+  },
+  
+  "DATA_SPLIT_CONFIGURATION": {
+    "train_test_split": 0.2,
+    "notes": "80% training, 20% testing",
+    "random_seed": 42,
+    "stratify": false,
+    "comment": "Fixed seed ensures reproducibility"
+  },
+  
+  "DEEP_LEARNING_CONFIGURATION": {
+    "batch_size": 32,
+    "batch_size_notes": "Smaller = more stable but slower (try 16 or 8 if OOM)",
+    "epochs": 50,
+    "epochs_notes": "More epochs = better training but longer time",
+    "learning_rate": 0.001,
+    "learning_rate_notes": "1e-3 is standard. Higher = faster but unstable",
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "device": "cpu",
+    "device_notes": "Use 'cuda' if GPU available (10x faster)"
+  },
+  
+  "MODELS_TO_TRAIN": {
+    "deep_learning_models": [
+      "ResNet1D",
+      "LSTM",
+      "Transformer",
+      "GRU",
+      "CNN_LSTM",
+      "BiLSTM"
+    ],
+    "classical_ml_models": [
+      "Decision Tree",
+      "KNN",
+      "SVM",
+      "Naive Bayes"
+    ],
+    "total_models": 10
+  },
+  
+  "EVALUATION_METRICS": {
+    "classification_metrics": [
+      "Accuracy",
+      "Precision (weighted)",
+      "Recall (weighted)",
+      "F1-Score (weighted)"
+    ],
+    "confusion_matrix": true,
+    "primary_metric_for_ranking": "F1-Score"
+  },
+  
+  "VISUALIZATION_CONFIGURATION": {
+    "generate_plots": true,
+    "plot_format": "PNG",
+    "plot_dpi": 300,
+    "plot_directory": "results/model_comparison/plots",
+    "plots_to_generate": [
+      "Model Performance Comparison (4 metrics)",
+      "Classifier Comparison (Accuracy vs F1)",
+      "Deep vs Classical ML",
+      "Ranking Heatmap",
+      "Metric Distribution",
+      "Top Models Radar Chart"
+    ]
+  },
+  
+  "ADVANCED_CONFIGURATION": {
+    "validation_during_training": true,
+    "early_stopping": false,
+    "dropout_rate": 0.3,
+    "batch_normalization": true,
+    "random_state_settings": {
+      "numpy_seed": 42,
+      "torch_seed": 42,
+      "python_seed": 42
+    }
+  },
+  
+  "QUICK_TWEAKS": {
+    "SLOW_EXECUTION": {
+      "recommendation": "If training is slow",
+      "batch_size": 64,
+      "epochs": 30,
+      "device": "cuda",
+      "expected_speedup": "5-10x faster"
+    },
+    "MEMORY_ISSUE": {
+      "recommendation": "If out of memory error",
+      "batch_size": 16,
+      "epochs": 50,
+      "device": "cpu"
+    },
+    "QUICK_TEST": {
+      "recommendation": "For quick test before full run",
+      "batch_size": 32,
+      "epochs": 5,
+      "subset_data": "first 1000 samples",
+      "expected_time": "1-2 minutes"
+    },
+    "HIGH_ACCURACY": {
+      "recommendation": "For best accuracy",
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "device": "cuda",
+      "expected_time": "30-40 minutes"
+    }
+  },
+  
+  "TROUBLESHOOTING_PRESETS": {
+    "very_low_accuracy": {
+      "check": "Data quality and preprocessing",
+      "actions": ["Run validate_model_comparison.py", "Check label creation", "Verify data normalization"]
+    },
+    "out_of_memory": {
+      "check": "Memory constraints",
+      "actions": ["Reduce batch_size to 8", "Reduce epochs to 20", "Use GPU if available"]
+    },
+    "slow_performance": {
+      "check": "Performance optimization",
+      "actions": ["Enable GPU", "Increase batch_size", "Reduce epochs"]
+    },
+    "non_reproducible_results": {
+      "check": "Random seed configuration",
+      "actions": ["Verify random_seed is set", "Check torch.manual_seed()", "Disable GPU randomness"]
+    }
+  },
+  
+  "RECOMMENDED_SETTINGS": {
+    "FOR_LAPTOP": {
+      "batch_size": 32,
+      "epochs": 30,
+      "device": "cpu",
+      "expected_time_minutes": "15-25"
+    },
+    "FOR_WORKSTATION": {
+      "batch_size": 64,
+      "epochs": 50,
+      "device": "cpu",
+      "expected_time_minutes": "20-30"
+    },
+    "FOR_GPU_MACHINE": {
+      "batch_size": 32,
+      "epochs": 50,
+      "device": "cuda",
+      "expected_time_minutes": "3-5"
+    },
+    "FOR_HIGH_ACCURACY": {
+      "batch_size": 16,
+      "epochs": 100,
+      "device": "cuda",
+      "expected_time_minutes": "15-20"
+    }
+  },
+  
+  "VALIDATION_CHECKLIST": {
+    "before_running": [
+      "✓ Data file exists: data/processed/all_ppg_ssl.npy",
+      "✓ Encoder file exists: models/ssl_encoder_best.pt",
+      "✓ validate_model_comparison.py passes all checks",
+      "✓ 30+ minutes available (first-time run)"
+    ],
+    "after_running": [
+      "✓ results/model_comparison/model_comparison.csv exists",
+      "✓ results/model_comparison/plots/ has 6 PNG files",
+      "✓ summary_report.txt has content",
+      "✓ detailed_analysis.txt has content"
+    ]
+  },
+  
+  "NOTES": {
+    "general": "This configuration is the default. Modify for your specific needs.",
+    "reproducibility": "Keep random_seed fixed to ensure reproducible results.",
+    "performance": "Trade-off between training time and model quality.",
+    "accuracy": "More epochs and smaller learning rates generally lead to better accuracy.",
+    "speed": "Increase batch_size or enable GPU for faster training.",
+    "memory": "Reduce batch_size if running out of memory.",
+    "customization": "See MODEL_COMPARISON_GUIDE.py for extension options."
+  }
+}

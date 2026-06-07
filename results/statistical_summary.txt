@@ -1,0 +1,31 @@
+STATISTICAL SUMMARY
+========================================================================
+
+Average Performance - Deep Models
+- Accuracy: 0.7623
+- Precision: 0.7669
+- Recall: 0.7561
+- F1: 0.7612
+- MAE: 0.4605
+- RMSE: 0.5468
+- R2: 0.3888
+
+Average Performance - Classical Models
+- Accuracy: 0.6762
+- Precision: 0.6780
+- Recall: 0.6697
+- F1: 0.6738
+- MAE: 0.3856
+- RMSE: 0.4795
+- R2: 0.0661
+
+Best Raw Model: ResNet1D (Raw) (F1=0.9700)
+Best Embedding Model: BiLSTM (F1=0.7144)
+Best Embedding minus Best Raw Differences:
+- DeltaAccuracy: -0.2633
+- DeltaPrecision: -0.2742
+- DeltaRecall: -0.2360
+- DeltaF1: -0.2556
+- DeltaMAE: -0.8285
+- DeltaRMSE: -1.0633
+- DeltaR2: -0.6129

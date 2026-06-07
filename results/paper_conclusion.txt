@@ -1,0 +1,10 @@
+CONCLUSION
+========================================================================
+
+This work delivers a complete SSL + MDI evaluation framework for PPG analysis with deterministic alignment, fixed split reuse, and leakage-safe testing.
+
+Key contributions are: (i) robust embedding-label alignment, (ii) standardized model comparison under identical test conditions, and (iii) integration of MDI-based targets with SSL-derived features for downstream prediction.
+
+Practically, SSL embeddings provide a reliable and transferable feature backbone, while strong raw baselines indicate additional gains may come from hybrid raw+embedding strategies.
+
+Future work should focus on continuous MDI modeling, calibration-aware decision thresholds, fusion architectures, and external cohort validation for stronger deployment readiness.

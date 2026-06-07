@@ -1,0 +1,104 @@
+2026-04-14 02:38:39,665 - INFO - Starting Final PPG SSL + MDI Comparison (v3)...
+2026-04-14 02:38:39,996 - INFO - Split consistency verified. Test set size: 7069
+2026-04-14 02:38:39,996 - INFO - Training Model 2: LSTM (Raw Signals)...
+2026-04-14 02:43:00,418 - INFO - Starting Final PPG SSL + MDI Comparison (v3)...
+2026-04-14 02:43:00,608 - INFO - Split consistency verified. Test set size: 7069
+2026-04-14 02:43:00,608 - INFO - Training Model 2: LSTM (Raw Signals)...
+2026-04-14 02:43:59,129 - INFO -   LSTM (Raw) Epoch  1 | Acc: 0.5933
+2026-04-14 02:44:52,019 - INFO -   LSTM (Raw) Epoch  2 | Acc: 0.5285
+2026-04-14 02:45:47,205 - INFO -   LSTM (Raw) Epoch  3 | Acc: 0.4999
+2026-04-14 02:46:42,521 - INFO -   LSTM (Raw) Epoch  4 | Acc: 0.5643
+2026-04-14 02:47:37,721 - INFO -   LSTM (Raw) Epoch  5 | Acc: 0.6013
+2026-04-14 02:48:31,221 - INFO -   LSTM (Raw) Epoch  6 | Acc: 0.6059
+2026-04-14 02:49:25,094 - INFO -   LSTM (Raw) Epoch  7 | Acc: 0.6131
+2026-04-14 02:50:24,659 - INFO -   LSTM (Raw) Epoch  8 | Acc: 0.6163
+2026-04-14 02:51:24,351 - INFO -   LSTM (Raw) Epoch  9 | Acc: 0.6351
+2026-04-14 02:52:23,874 - INFO -   LSTM (Raw) Epoch 10 | Acc: 0.6485
+2026-04-14 02:53:19,810 - INFO -   LSTM (Raw) Epoch 11 | Acc: 0.6788
+2026-04-14 02:54:15,861 - INFO -   LSTM (Raw) Epoch 12 | Acc: 0.7164
+2026-04-14 02:55:13,602 - INFO -   LSTM (Raw) Epoch 13 | Acc: 0.7408
+2026-04-14 02:56:11,462 - INFO -   LSTM (Raw) Epoch 14 | Acc: 0.7618
+2026-04-14 02:57:09,118 - INFO -   LSTM (Raw) Epoch 15 | Acc: 0.7762
+2026-04-14 02:58:06,749 - INFO -   LSTM (Raw) Epoch 16 | Acc: 0.7821
+2026-04-14 02:59:01,376 - INFO -   LSTM (Raw) Epoch 17 | Acc: 0.7953
+2026-04-14 02:59:56,883 - INFO -   LSTM (Raw) Epoch 18 | Acc: 0.8006
+2026-04-14 03:00:53,032 - INFO -   LSTM (Raw) Epoch 19 | Acc: 0.8072
+2026-04-14 03:01:49,377 - INFO -   LSTM (Raw) Epoch 20 | Acc: 0.8132
+2026-04-14 03:02:45,759 - INFO -   LSTM (Raw) Epoch 21 | Acc: 0.8153
+2026-04-14 03:03:42,103 - INFO -   LSTM (Raw) Epoch 22 | Acc: 0.8182
+2026-04-14 03:04:38,706 - INFO -   LSTM (Raw) Epoch 23 | Acc: 0.8225
+2026-04-14 03:05:35,054 - INFO -   LSTM (Raw) Epoch 24 | Acc: 0.8273
+2026-04-14 03:06:31,368 - INFO -   LSTM (Raw) Epoch 25 | Acc: 0.8287
+2026-04-14 03:07:27,807 - INFO -   LSTM (Raw) Epoch 26 | Acc: 0.8308
+2026-04-14 03:08:24,590 - INFO -   LSTM (Raw) Epoch 27 | Acc: 0.8308
+2026-04-14 03:09:21,128 - INFO -   LSTM (Raw) Epoch 28 | Acc: 0.8357
+2026-04-14 03:10:17,521 - INFO -   LSTM (Raw) Epoch 29 | Acc: 0.8372
+2026-04-14 03:11:13,704 - INFO -   LSTM (Raw) Epoch 30 | Acc: 0.8358
+2026-04-14 03:12:11,999 - INFO -   LSTM (Raw) Epoch 31 | Acc: 0.8387
+2026-04-14 03:13:20,640 - INFO - Starting Final PPG SSL + MDI Comparison (v3)...
+2026-04-14 03:13:20,818 - INFO - Split consistency verified. Test set size: 7069
+2026-04-14 03:13:20,819 - INFO - Training Model 2: LSTM (Raw Signals)...
+2026-04-14 03:14:22,261 - INFO -   LSTM (Raw) Epoch  1 | Acc: 0.5956
+2026-04-14 03:15:15,998 - INFO -   LSTM (Raw) Epoch  2 | Acc: 0.6026
+2026-04-14 03:16:17,871 - INFO -   LSTM (Raw) Epoch  3 | Acc: 0.5862
+2026-04-14 03:17:22,683 - INFO -   LSTM (Raw) Epoch  4 | Acc: 0.6202
+2026-04-14 03:18:25,050 - INFO -   LSTM (Raw) Epoch  5 | Acc: 0.6382
+2026-04-14 03:19:19,680 - INFO -   LSTM (Raw) Epoch  6 | Acc: 0.6496
+2026-04-14 03:20:17,216 - INFO -   LSTM (Raw) Epoch  7 | Acc: 0.6692
+2026-04-14 03:21:21,420 - INFO -   LSTM (Raw) Epoch  8 | Acc: 0.7117
+2026-04-14 03:22:25,132 - INFO -   LSTM (Raw) Epoch  9 | Acc: 0.7340
+2026-04-14 03:23:26,913 - INFO -   LSTM (Raw) Epoch 10 | Acc: 0.7472
+2026-04-14 03:24:21,590 - INFO -   LSTM (Raw) Epoch 11 | Acc: 0.7540
+2026-04-14 03:25:24,685 - INFO -   LSTM (Raw) Epoch 12 | Acc: 0.7619
+2026-04-14 03:26:28,202 - INFO -   LSTM (Raw) Epoch 13 | Acc: 0.7702
+2026-04-14 03:27:32,258 - INFO -   LSTM (Raw) Epoch 14 | Acc: 0.7807
+2026-04-14 03:28:34,437 - INFO -   LSTM (Raw) Epoch 15 | Acc: 0.7945
+2026-04-14 03:29:30,983 - INFO -   LSTM (Raw) Epoch 16 | Acc: 0.7999
+2026-04-14 03:30:30,412 - INFO -   LSTM (Raw) Epoch 17 | Acc: 0.8078
+2026-04-14 03:31:33,255 - INFO -   LSTM (Raw) Epoch 18 | Acc: 0.8171
+2026-04-14 03:32:36,067 - INFO -   LSTM (Raw) Epoch 19 | Acc: 0.8233
+2026-04-14 03:33:39,075 - INFO -   LSTM (Raw) Epoch 20 | Acc: 0.8265
+2026-04-14 03:34:41,694 - INFO -   LSTM (Raw) Epoch 21 | Acc: 0.8316
+2026-04-14 03:35:44,342 - INFO -   LSTM (Raw) Epoch 22 | Acc: 0.8316
+2026-04-14 03:36:47,108 - INFO -   LSTM (Raw) Epoch 23 | Acc: 0.8306
+2026-04-14 03:37:49,604 - INFO -   LSTM (Raw) Epoch 24 | Acc: 0.8343
+2026-04-14 03:38:52,137 - INFO -   LSTM (Raw) Epoch 25 | Acc: 0.8330
+2026-04-14 03:39:54,928 - INFO -   LSTM (Raw) Epoch 26 | Acc: 0.8366
+2026-04-14 03:40:57,400 - INFO -   LSTM (Raw) Epoch 27 | Acc: 0.8403
+2026-04-14 03:41:59,928 - INFO -   LSTM (Raw) Epoch 28 | Acc: 0.8412
+2026-04-14 03:43:04,170 - INFO -   LSTM (Raw) Epoch 29 | Acc: 0.8443
+2026-04-14 03:44:06,858 - INFO -   LSTM (Raw) Epoch 30 | Acc: 0.8423
+2026-04-14 03:45:09,389 - INFO -   LSTM (Raw) Epoch 31 | Acc: 0.8467
+2026-04-14 03:46:11,949 - INFO -   LSTM (Raw) Epoch 32 | Acc: 0.8427
+2026-04-14 03:47:15,476 - INFO -   LSTM (Raw) Epoch 33 | Acc: 0.8463
+2026-04-14 03:48:19,139 - INFO -   LSTM (Raw) Epoch 34 | Acc: 0.8467
+2026-04-14 03:49:22,849 - INFO -   LSTM (Raw) Epoch 35 | Acc: 0.8507
+2026-04-14 03:50:25,388 - INFO -   LSTM (Raw) Epoch 36 | Acc: 0.8508
+2026-04-14 03:51:28,092 - INFO -   LSTM (Raw) Epoch 37 | Acc: 0.8528
+2026-04-14 03:52:30,995 - INFO -   LSTM (Raw) Epoch 38 | Acc: 0.8510
+2026-04-14 03:53:33,980 - INFO -   LSTM (Raw) Epoch 39 | Acc: 0.8540
+2026-04-14 03:54:36,723 - INFO -   LSTM (Raw) Epoch 40 | Acc: 0.8552
+2026-04-14 03:55:39,332 - INFO -   LSTM (Raw) Epoch 41 | Acc: 0.8533
+2026-04-14 03:56:42,089 - INFO -   LSTM (Raw) Epoch 42 | Acc: 0.8569
+2026-04-14 03:57:44,840 - INFO -   LSTM (Raw) Epoch 43 | Acc: 0.8573
+2026-04-14 03:58:47,644 - INFO -   LSTM (Raw) Epoch 44 | Acc: 0.8587
+2026-04-14 03:59:50,493 - INFO -   LSTM (Raw) Epoch 45 | Acc: 0.8576
+2026-04-14 04:00:54,586 - INFO -   LSTM (Raw) Epoch 46 | Acc: 0.8590
+2026-04-14 04:01:57,466 - INFO -   LSTM (Raw) Epoch 47 | Acc: 0.8608
+2026-04-14 04:03:00,580 - INFO -   LSTM (Raw) Epoch 48 | Acc: 0.8623
+2026-04-14 04:04:04,320 - INFO -   LSTM (Raw) Epoch 49 | Acc: 0.8614
+2026-04-14 04:05:07,409 - INFO -   LSTM (Raw) Epoch 50 | Acc: 0.8635
+2026-04-14 04:05:09,913 - INFO - LSTM (Model 2) complete. Partial results saved. Stopping for today.
+2026-04-14 15:13:03,782 - INFO - Starting Final PPG SSL + MDI Comparison (v3)...
+2026-04-14 15:13:04,178 - INFO - Split consistency verified. Test set size: 7069
+2026-04-14 15:13:04,178 - INFO - Loading partial results from results/model_comparison\model_comparison_PARTIAL.csv...
+2026-04-14 15:13:04,196 - INFO - Resuming training for Models 3-10 using SSL Embeddings...
+2026-04-14 15:13:04,286 - INFO - Training Transformer (Emb) using embeddings...
+2026-04-14 15:15:14,002 - INFO - Starting Final PPG SSL + MDI Comparison (v3)...
+2026-04-14 15:15:14,202 - INFO - Split consistency verified. Test set size: 7069
+2026-04-14 15:15:14,202 - INFO - Loading partial results from results/model_comparison\model_comparison_PARTIAL.csv...
+2026-04-14 15:15:14,207 - INFO - Resuming training for Models 3-10 using SSL Embeddings...
+2026-04-14 15:15:14,262 - INFO - Training Transformer (Emb) using embeddings...
+2026-04-14 15:15:30,174 - INFO -   Transformer (Emb) Epoch  5 | Train Acc: 0.6921
+2026-04-14 15:15:43,790 - INFO -   Transformer (Emb) Epoch 10 | Train Acc: 0.6979
+2026-04-14 15:15:57,861 - INFO -   Transformer (Emb) Epoch 15 | Train Acc: 0.7018

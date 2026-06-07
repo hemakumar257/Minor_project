@@ -1,0 +1,10 @@
+{
+  "nan_in_results": false,
+  "used_fixed_split_file": true,
+  "metrics_realistic": true,
+  "alignment_report_validated": true,
+  "split_policy": "70/15/15",
+  "train_size": 32984,
+  "val_size": 7069,
+  "test_size": 7069
+}

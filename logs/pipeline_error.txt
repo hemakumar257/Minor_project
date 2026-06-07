@@ -1,0 +1,437 @@
+﻿2026-04-10 18:02:59,494 | INFO     | Device: cpu
+python : --- Logging 
+error ---
+At line:1 char:1
++ python 
+src/run_full_pipeline.py 
+2>&1 | Out-File -Encoding 
+utf8 logs/p ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (-  
+  -- Logging error ---:   
+ String) [], RemoteExc    
+eption
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 37-92: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+711, in main
+    log.info("\u2554\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2557")
+Message: '\u2554\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2557'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 37-92: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+711, in main
+    log.info("\u2554\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2557")
+Message: '\u2554\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2557'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character '\u2551' 
+in position 37: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+712, in main
+    log.info("\u2551  PPG 
+Digital Twin ù Full 
+End-to-End Pipeline       
+  \u2551")
+Message: '\u2551  PPG 
+Digital Twin ù Full 
+End-to-End Pipeline       
+  \u2551'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character '\u2551' 
+in position 37: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+712, in main
+    log.info("\u2551  PPG 
+Digital Twin ù Full 
+End-to-End Pipeline       
+  \u2551")
+Message: '\u2551  PPG 
+Digital Twin ù Full 
+End-to-End Pipeline       
+  \u2551'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 37-92: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+713, in main
+    log.info("\u255a\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u255d")
+Message: '\u255a\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u255d'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\logging\__init__.py", 
+line 1163, in emit
+    stream.write(msg + 
+self.terminator)
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 37-92: character 
+maps to <undefined>
+Call stack:
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+713, in main
+    log.info("\u255a\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u255d")
+Message: '\u255a\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u2550\u2550\u2550\u2550
+\u2550\u2550\u2550\u2550\u
+2550\u2550\u2550\u2550\u25
+50\u255d'
+Arguments: ()
+2026-04-10 18:02:59,502 | INFO     | Generating synthetic PPG dataset à
+2026-04-10 18:03:11,759 | INFO     |   Total windows: 2480
+2026-04-10 18:03:11,761 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:03:11,778 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:03:11,778 | INFO     | ============================================================
+2026-04-10 18:03:11,778 | INFO     | PHASE 4 ù Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:03:11,778 | INFO     | ============================================================
+Traceback (most recent 
+call last):
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+804, in <module>
+    main()
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+730, in main
+    ssl_history = 
+train_ssl(encoder, 
+signals, epochs=30, 
+batch_size=128, lr=3e-4)
+                  ^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+309, in train_ssl
+    for xi, xj in loader:
+                  ^^^^^^
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\site-packages\torch\utils
+\data\dataloader.py", 
+line 701, in __next__
+    data = 
+self._next_data()
+           
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\site-packages\torch\utils
+\data\dataloader.py", 
+line 757, in _next_data
+    data = self._dataset_f
+etcher.fetch(index)  # 
+may raise StopIteration
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\sco
+op\apps\python\current\Lib
+\site-packages\torch\utils
+\data\_utils\fetch.py", 
+line 52, in fetch
+    data = 
+[self.dataset[idx] for 
+idx in 
+possibly_batched_index]
+            
+~~~~~~~~~~~~^^^^^
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+266, in __getitem__
+    return augment(x), 
+augment(x)
+           ^^^^^^^^^^
+  File "C:\Users\annam\One
+Drive\Desktop\PPG\src\run_
+full_pipeline.py", line 
+250, in augment
+    x[:, :, 
+start:start+50] = 0       
+            # masking
+    
+~^^^^^^^^^^^^^^^^^^^^^^
+IndexError: too many 
+indices for tensor of 
+dimension 2

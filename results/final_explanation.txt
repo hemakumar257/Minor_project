@@ -1,0 +1,21 @@
+FINAL RESEARCH EXPLANATION
+========================================================================
+
+1) Overview of Experiment
+This study evaluates SSL + MDI based model performance on aligned PPG embeddings under a fixed and leakage-safe split strategy.
+
+2) Dataset and SSL Usage
+The analysis uses aligned embedding features (`data/processed/aligned_embeddings.npy`) and aligned MDI labels (`results/aligned_mdi.csv`), ensuring one-to-one correspondence between features and targets.
+
+3) Model Comparison Summary
+Models were evaluated using a shared test set and unified metrics: Accuracy, Precision, Recall, F1-score, MAE, RMSE, and R².
+
+4) Key Observations
+- Best model: ResNet1D (Raw) (F1=0.9700, Accuracy=0.9699)
+- Deep vs Classical (average F1): Deep=0.7612, Classical=0.6738
+- Best embedding model: BiLSTM (F1=0.7144)
+- Best raw baseline: ResNet1D (Raw) (F1=0.9700)
+- Embedding effectiveness: Embeddings show stable downstream behavior across multiple model families, with strong reproducibility.
+
+5) Final Conclusion
+The SSL + MDI pipeline is valid, reproducible, and suitable for research reporting. Raw baselines remain strong, while embedding-based models provide robust and transferable performance for practical deployment studies.

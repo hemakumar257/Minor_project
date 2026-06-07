@@ -1,0 +1,59 @@
+2026-04-07 12:56:42,231 | INFO     | Device: cpu
+2026-04-07 12:56:42,341 | INFO     | Generating synthetic PPG dataset …
+2026-04-07 12:56:57,746 | INFO     |   Total windows: 2480
+2026-04-07 12:56:57,771 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-07 12:56:57,815 | INFO     |   Encoder params: 2,446,848
+2026-04-07 12:56:57,815 | INFO     | ============================================================
+2026-04-07 12:56:57,816 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-07 12:56:57,816 | INFO     | ============================================================
+2026-04-10 18:01:26,709 | INFO     | Device: cpu
+2026-04-10 18:01:26,766 | INFO     | Generating synthetic PPG dataset …
+2026-04-10 18:01:38,976 | INFO     |   Total windows: 2480
+2026-04-10 18:01:38,980 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:01:39,043 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:01:39,045 | INFO     | ============================================================
+2026-04-10 18:01:39,045 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:01:39,045 | INFO     | ============================================================
+2026-04-10 18:02:05,449 | INFO     | Device: cpu
+2026-04-10 18:02:05,455 | INFO     | Generating synthetic PPG dataset …
+2026-04-10 18:02:17,850 | INFO     |   Total windows: 2480
+2026-04-10 18:02:17,851 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:02:17,876 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:02:17,876 | INFO     | ============================================================
+2026-04-10 18:02:17,877 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:02:17,877 | INFO     | ============================================================
+2026-04-10 18:02:59,494 | INFO     | Device: cpu
+2026-04-10 18:02:59,502 | INFO     | Generating synthetic PPG dataset …
+2026-04-10 18:03:11,759 | INFO     |   Total windows: 2480
+2026-04-10 18:03:11,761 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:03:11,778 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:03:11,778 | INFO     | ============================================================
+2026-04-10 18:03:11,778 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:03:11,778 | INFO     | ============================================================
+2026-04-10 18:05:25,783 | INFO     | Device: cpu
+2026-04-10 18:05:25,790 | INFO     | Generating synthetic PPG dataset …
+2026-04-10 18:05:38,402 | INFO     |   Total windows: 2480
+2026-04-10 18:05:38,403 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:05:38,446 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:05:38,449 | INFO     | ============================================================
+2026-04-10 18:05:38,451 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:05:38,453 | INFO     | ============================================================
+2026-04-10 18:05:57,730 | INFO     |   [SSL] Epoch   1/30  Loss=4.2045
+2026-04-10 18:09:17,311 | INFO     | Device: cpu
+2026-04-10 18:09:17,413 | INFO     | Generating synthetic PPG dataset …
+2026-04-10 18:09:29,909 | INFO     |   Total windows: 2480
+2026-04-10 18:09:29,912 | INFO     |   Dataset: 2480 windows | Stress balance: 41% positive | Activity classes: [0 1 2 3]
+2026-04-10 18:09:29,964 | INFO     |   Encoder params: 2,446,848
+2026-04-10 18:09:29,964 | INFO     | ============================================================
+2026-04-10 18:09:29,965 | INFO     | PHASE 4 — Self-Supervised Pre-training (SimCLR)
+2026-04-10 18:09:29,965 | INFO     | ============================================================
+2026-04-10 18:09:51,330 | INFO     |   [SSL] Epoch   1/10  Loss=4.2045
+2026-04-10 18:10:58,958 | INFO     |   [SSL] Epoch   5/10  Loss=3.8405
+2026-04-10 18:12:29,558 | INFO     |   [SSL] Epoch  10/10  Loss=3.7747
+2026-04-10 18:12:29,589 | INFO     | ============================================================
+2026-04-10 18:12:29,589 | INFO     | PHASE 5 — Multi-Task Fine-Tuning
+2026-04-10 18:12:29,589 | INFO     | ============================================================
+2026-04-10 18:12:34,008 | INFO     |   [MTL] Epoch   1/15  Train=11186.0823  Val=10669.2761
+2026-04-10 18:12:51,706 | INFO     |   [MTL] Epoch   5/15  Train=7476.2033  Val=6737.9945
+2026-04-10 18:13:00,129 | INFO     |   [MTL] Epoch 8: Unfreezing encoder …
+2026-04-10 18:13:28,594 | INFO     |   [MTL] Epoch  10/15  Train=188.3035  Val=122.8458

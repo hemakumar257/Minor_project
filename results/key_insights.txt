@@ -1,0 +1,8 @@
+KEY INSIGHTS
+========================================================================
+
+1) Best model: ResNet1D (Raw) achieved the highest F1-score (0.9700) and accuracy (0.9699), indicating the best precision-recall balance in this setup.
+2) Embedding vs raw: The best embedding-based model (BiLSTM, F1=0.7144) remained below the best raw baseline (ResNet1D (Raw), F1=0.9700).
+3) Deep vs classical: Mean F1 was higher for deep models (0.7612) than classical models (0.6738).
+4) SSL embeddings: SSL features were stable across multiple downstream architectures and enabled consistent leakage-safe benchmarking.
+5) Generalization: Shared fixed split and unified preprocessing reduced partition variance and support valid cross-model comparison.

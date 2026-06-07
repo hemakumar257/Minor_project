@@ -1,0 +1,39 @@
+# Centralized Configuration for PPG SSL and Multi-task Modeling
+
+project_name: "PPG Digital Twin Vasculature"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  labels: "data/labels"
+  checkpoints: "models"
+  logs: "logs"
+
+preprocessing:
+  target_fs: 64.0        # Sampling Rate in Hz
+  window_size: 512       # Samples per window (8 seconds at 64Hz)
+  overlap: 0.5           # 50% overlap
+  bandpass_freq: [0.5, 8.0] # Frequency range in Hz
+  normalization: "zscore"
+
+model:
+  encoder:
+    type: "cnn"         # ResNet-style or basic CNN
+    hidden_dim: 128
+  transformer:
+    n_layers: 4
+    n_heads: 8
+    dropout: 0.1
+  ssl:
+    projection_dim: 64
+  tasks:
+    bp_prediction: true # Regression
+    stress_classification: true # Classification
+
+training:
+  batch_size: 32
+  learning_rate: 0.001
+  epochs_ssl: 50
+  epochs_finetune: 30
+  device: "cuda"        # Or "cpu"
+  save_every: 5         # Save checkpoint every 5 epochs

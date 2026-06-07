@@ -1,0 +1,77 @@
+2026-04-14 15:56:06,428 - INFO - Using MDI column: window_idx
+2026-04-14 15:56:06,432 - WARNING - Sample mismatch detected (embeddings=47122, mdi=3514). Aligning by leading 3514 rows. Please confirm this matches your ResNet/LSTM split source.
+2026-04-14 15:56:06,433 - INFO - Binary threshold (median MDI): 385.500000
+2026-04-14 15:56:06,441 - INFO - Using fixed split (created existing split file)
+2026-04-14 15:56:06,477 - INFO - Training deep model: Transformer
+2026-04-14 15:56:46,694 - INFO - Early stopping at epoch 21
+2026-04-14 15:56:46,824 - INFO - Training deep model: GRU
+2026-04-14 15:58:58,203 - INFO - Using MDI column: mdi
+2026-04-14 15:58:58,208 - WARNING - Sample mismatch detected (embeddings=47122, mdi=3514). Aligning by leading 3514 rows. Please confirm this matches your ResNet/LSTM split source.
+2026-04-14 15:58:58,208 - INFO - Binary threshold (median MDI): 0.610064
+2026-04-14 15:58:58,269 - INFO - Using fixed split (reused split file)
+2026-04-14 15:58:58,286 - INFO - Training deep model: Transformer
+2026-04-14 15:59:30,018 - INFO - Early stopping at epoch 16
+2026-04-14 15:59:30,101 - INFO - Training deep model: GRU
+2026-04-14 16:00:18,554 - INFO - Early stopping at epoch 46
+2026-04-14 16:00:18,637 - INFO - Training deep model: CNN + LSTM
+2026-04-14 16:00:42,937 - INFO - Early stopping at epoch 24
+2026-04-14 16:00:43,013 - INFO - Training deep model: BiLSTM
+2026-04-14 16:01:24,204 - INFO - Early stopping at epoch 22
+2026-04-14 16:01:24,294 - INFO - Training deep model: CNN + LSTM
+2026-04-14 16:02:00,384 - INFO - Early stopping at epoch 36
+2026-04-14 16:02:00,414 - INFO - Training deep model: BiLSTM
+2026-04-14 16:02:21,466 - INFO - Early stopping at epoch 8
+2026-04-14 16:02:25,724 - INFO - Training classical model: Decision Tree
+2026-04-14 16:02:25,917 - INFO - Training classical model: KNN (k=7)
+2026-04-14 16:02:25,935 - INFO - Training classical model: Naive Bayes
+2026-04-14 16:02:25,950 - INFO - Training classical model: SVM (rbf)
+2026-04-14 16:02:27,874 - INFO - Merged existing baseline rows from results/model_comparison/model_comparison_PARTIAL.csv
+2026-04-14 16:02:53,428 - INFO - Training classical model: Decision Tree
+2026-04-14 16:02:53,583 - INFO - Training classical model: KNN (k=5)
+2026-04-14 16:02:53,599 - INFO - Training classical model: Naive Bayes
+2026-04-14 16:02:53,610 - INFO - Training classical model: SVM (rbf)
+2026-04-14 16:02:54,427 - INFO - Merged existing baseline rows from results/model_comparison/model_comparison_PARTIAL.csv
+2026-04-14 16:03:01,201 - INFO - Using MDI column: mdi
+2026-04-14 16:03:01,204 - WARNING - Sample mismatch detected (embeddings=47122, mdi=3514). Aligning by leading 3514 rows. Please confirm this matches your ResNet/LSTM split source.
+2026-04-14 16:03:01,205 - INFO - Binary threshold (median MDI): 0.610064
+2026-04-14 16:03:01,209 - INFO - Using fixed split (reused split file)
+2026-04-14 16:03:01,222 - INFO - Training deep model: Transformer
+2026-04-14 16:03:31,879 - INFO - Early stopping at epoch 16
+2026-04-14 16:03:31,959 - INFO - Training deep model: GRU
+2026-04-14 16:05:15,101 - INFO - Early stopping at epoch 22
+2026-04-14 16:05:15,194 - INFO - Training deep model: CNN + LSTM
+2026-04-14 16:05:58,645 - INFO - Early stopping at epoch 36
+2026-04-14 16:05:58,673 - INFO - Training deep model: BiLSTM
+2026-04-14 16:06:26,364 - INFO - Early stopping at epoch 8
+2026-04-14 16:06:30,184 - INFO - Training classical model: Decision Tree
+2026-04-14 16:06:30,358 - INFO - Training classical model: KNN (k=7)
+2026-04-14 16:06:30,377 - INFO - Training classical model: Naive Bayes
+2026-04-14 16:06:30,388 - INFO - Training classical model: SVM (rbf)
+2026-04-14 16:06:32,109 - INFO - Merged existing baseline rows from results/model_comparison/model_comparison_PARTIAL.csv
+2026-04-14 16:06:35,401 - INFO - Saved: results/model_comparison.csv
+2026-04-14 16:06:35,402 - INFO - Saved plots: results/plots
+2026-04-14 16:06:35,402 - INFO - Saved report: results/final_report.txt
+2026-04-14 16:06:35,402 - INFO - Saved validation: results/final_validation.json
+2026-04-14 16:15:46,795 - INFO - Using MDI column: mdi
+2026-04-14 16:22:38,371 - INFO - Using MDI column: mdi
+2026-04-14 16:22:38,403 - INFO - Binary threshold (median MDI): 0.316720
+2026-04-14 16:22:38,410 - WARNING - Existing split indices incompatible with current aligned data, recreating split.
+2026-04-14 16:22:38,447 - INFO - Using fixed split (created split file)
+2026-04-14 16:22:38,522 - INFO - Training deep model: Transformer
+2026-04-14 16:34:46,440 - INFO - Early stopping at epoch 30
+2026-04-14 16:34:47,166 - INFO - Training deep model: GRU
+2026-04-14 16:53:20,320 - INFO - Early stopping at epoch 21
+2026-04-14 16:53:20,715 - INFO - Training deep model: CNN + LSTM
+2026-04-14 16:59:43,026 - INFO - Early stopping at epoch 41
+2026-04-14 16:59:43,193 - INFO - Training deep model: BiLSTM
+2026-04-14 17:12:44,476 - INFO - Early stopping at epoch 36
+2026-04-14 17:12:47,602 - INFO - Training classical model: Decision Tree
+2026-04-14 17:12:50,211 - INFO - Training classical model: KNN (k=9)
+2026-04-14 17:12:50,556 - INFO - Training classical model: Naive Bayes
+2026-04-14 17:12:50,588 - INFO - Training classical model: SVM (linear)
+2026-04-14 17:21:17,251 - INFO - Training classical model: SVM (rbf)
+2026-04-14 17:29:18,925 - INFO - Merged existing baseline rows from results/model_comparison/model_comparison_PARTIAL.csv
+2026-04-14 17:29:21,065 - INFO - Saved: results/model_comparison.csv
+2026-04-14 17:29:21,066 - INFO - Saved plots: results/plots
+2026-04-14 17:29:21,066 - INFO - Saved report: results/final_report.txt
+2026-04-14 17:29:21,066 - INFO - Saved validation: results/final_validation.json

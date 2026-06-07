@@ -1,0 +1,53 @@
+2026-04-12 11:10:46,976 | INFO | Device: cpu
+2026-04-12 11:10:46,977 | INFO | ============================================================
+2026-04-12 11:10:46,977 | INFO | Starting 5-Fold Cross-Validation for Stress Classification
+2026-04-12 11:10:46,977 | INFO | ============================================================
+2026-04-12 11:10:47,017 | INFO | Loaded 2999 samples, 1730.0 positive
+2026-04-12 11:10:47,018 | INFO | 
+--- FOLD 1/5 ---
+2026-04-12 11:10:49,417 | ERROR | ERROR: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'
+2026-04-12 11:10:49,418 | ERROR | Traceback (most recent call last):
+  File "C:\Users\annam\OneDrive\Desktop\PPG\src\phase_final_stress_classifier.py", line 296, in <module>
+    fold_results, best_acc = run_cv_training(n_splits=5, epochs=100, batch_size=32, lr=1e-3)
+                             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\annam\OneDrive\Desktop\PPG\src\phase_final_stress_classifier.py", line 222, in run_cv_training
+    scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='max', factor=0.5, patience=10, verbose=False)
+TypeError: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'
+
+2026-04-12 11:11:27,307 | INFO | Device: cpu
+2026-04-12 11:11:27,308 | INFO | ============================================================
+2026-04-12 11:11:27,309 | INFO | Starting 5-Fold Cross-Validation for Stress Classification
+2026-04-12 11:11:27,309 | INFO | ============================================================
+2026-04-12 11:11:27,323 | INFO | Loaded 2999 samples, 1730.0 positive
+2026-04-12 11:11:27,325 | INFO | 
+--- FOLD 1/5 ---
+2026-04-12 11:34:26,701 | INFO | Epoch  20 | Train Loss: 0.6699 | Val Loss: 0.6767 | Val Acc: 0.5967 | F1: 0.7469
+2026-04-12 11:39:09,227 | INFO | Early stopping at epoch 28
+2026-04-12 11:39:10,376 | INFO | Fold 1 Results: Accuracy=0.8067, F1=0.8532
+2026-04-12 11:39:10,394 | INFO | 
+--- FOLD 2/5 ---
+2026-04-12 11:51:48,765 | INFO | Epoch  20 | Train Loss: 0.6832 | Val Loss: 0.6799 | Val Acc: 0.5917 | F1: 0.7435
+2026-04-12 11:53:06,425 | INFO | Early stopping at epoch 22
+2026-04-12 11:53:07,558 | INFO | Fold 2 Results: Accuracy=0.7950, F1=0.8388
+2026-04-12 11:53:07,559 | INFO | 
+--- FOLD 3/5 ---
+2026-04-13 14:21:54,372 - ======================================================================
+2026-04-13 14:21:54,373 - FINAL MODEL TRAINING PIPELINE - ROBUST VERSION
+2026-04-13 14:21:54,373 - ======================================================================
+2026-04-13 14:21:54,373 - Configuration: 50 epochs, Device: cpu
+2026-04-13 14:21:54,373 - 
+STEP 1: Loading data...
+2026-04-13 14:21:54,628 - Loaded signals: (47122, 512)
+2026-04-13 14:21:54,660 - Data quality OK
+2026-04-13 14:21:54,660 - 
+STEP 2: Creating labels...
+2026-04-13 14:21:54,709 - Labels created. Distribution: Class 0: 23561, Class 1: 23561
+2026-04-13 14:21:54,710 - 
+STEP 3: Preparing data...
+2026-04-13 14:21:55,119 - Train: (37697, 512), Test: (9425, 512)
+2026-04-13 14:21:55,158 - 
+STEP 4: Training models...
+2026-04-13 14:21:57,670 - 
+======================================================================
+2026-04-13 14:21:57,670 - Training LSTM for 50 epochs
+2026-04-13 14:21:57,671 - ======================================================================

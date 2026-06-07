@@ -1,0 +1,341 @@
+"""
+================================================================================
+QUICK REFERENCE CARD
+Model Comparison Framework
+================================================================================
+
+RUN IN THIS ORDER:
+
+1. VALIDATE (2 min)
+   $ python validate_model_comparison.py
+   ✓ Checks data, encoder, dependencies, system
+
+2. COMPARE (15-25 min)
+   $ python comprehensive_model_comparison.py
+   ✓ Trains 10 models, evaluates, generates results
+
+3. VISUALIZE (<1 min)
+   $ python visualize_model_comparison.py
+   ✓ Creates 6 plots, detailed analysis
+
+DONE! Results in: results/model_comparison/
+
+================================================================================
+TROUBLESHOOTING QUICK FIXES
+================================================================================
+
+PROBLEM                  QUICK FIX
+─────────────────────────────────────────────────────────────────────────
+"Dataset not found"     → Run validate_model_comparison.py
+"Out of memory"         → Add to CONFIG: 'batch_size': 16
+"Very slow"             → Add to CONFIG: 'device': 'cuda'
+"Low accuracy"          → Check data quality with validate script
+"Different results"     → Ensure random_seed: 42 is set
+
+================================================================================
+KEY FILES & OUTPUTS
+================================================================================
+
+INPUTS YOU NEED:
+  • data/processed/all_ppg_ssl.npy
+  • models/ssl_encoder_best.pt
+
+OUTPUTS GENERATED:
+  • results/model_comparison/model_comparison.csv (results table)
+  • results/model_comparison/summary_report.txt (summary)
+  • results/model_comparison/detailed_analysis.txt (analysis)
+  • results/model_comparison/plots/ (6 PNG visualization files)
+
+================================================================================
+10 MODELS TRAINED
+================================================================================
+
+DEEP LEARNING (6):
+  1. ResNet1D             ├─ Convolutional
+  2. LSTM                 ├─ Recurrent
+  3. Transformer          ├─ Attention-based
+  4. GRU                  ├─ Recurrent (lighter than LSTM)
+  5. CNN_LSTM             ├─ Hybrid
+  6. BiLSTM               └─ Bidirectional Recurrent
+
+CLASSICAL ML (4):
+  7. Decision Tree        ├─ Interpretable
+  8. KNN                  ├─ Non-parametric
+  9. SVM                  ├─ Robust
+  10. Naive Bayes         └─ Fast baseline
+
+================================================================================
+METRICS EXPLAINED
+================================================================================
+
+ACCURACY:   % correct predictions (0-1, higher=better)
+PRECISION:  % predicted positives that are correct (0-1, higher=better)
+RECALL:     % actual positives that were found (0-1, higher=better)
+F1-SCORE:   Balanced metric = harmonic mean of precision & recall (0-1)
+
+→ USE F1-SCORE FOR MODEL COMPARISON ←
+
+================================================================================
+VISUALIZATIONS GENERATED
+================================================================================
+
+01. Model Performance Comparison
+    └─ 4 subplots showing all metrics for all models
+
+02. Classifier Comparison
+    └─ Accuracy vs F1-Score side-by-side
+
+03. Deep vs Classical ML
+    └─ Which paradigm performs better (with error bars)
+
+04. Ranking Heatmap
+    └─ Model rankings across metrics (color-coded)
+
+05. Metric Distribution
+    └─ Histograms showing performance spread
+
+06. Top 3 Models Radar
+    └─ Multi-metric comparison of best performers
+
+================================================================================
+MODIFYING CONFIGURATION
+================================================================================
+
+Default: CPU, 50 epochs, batch 32, learning rate 0.001
+
+FASTER TRAINING:
+  batch_size = 64 (or 128)
+  epochs = 30
+  device = 'cuda'
+
+BETTER ACCURACY:
+  epochs = 100
+  batch_size = 16
+  learning_rate = 0.0005
+
+MEMORY ISSUES:
+  batch_size = 8 or 16
+
+Edit CONFIG in comprehensive_model_comparison.py (around line 50)
+
+================================================================================
+TYPICAL RESULTS
+================================================================================
+
+Well-performing model:
+  • Accuracy: 0.80-0.90
+  • Precision: 0.80-0.90
+  • Recall: 0.80-0.90
+  • F1-Score: 0.80-0.90
+
+Top deep learning:    Usually 0.85-0.92 (best overall)
+Top classical ML:     Usually 0.75-0.88 (faster training)
+SVM:                  Often 0.83-0.87 (good balance)
+LSTM/BiLSTM:          Often 0.85-0.92 (best performance)
+
+Expected runtime:
+  • CPU: 15-25 minutes
+  • GPU: 3-5 minutes
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. ANALYZE TOP MODEL
+   • Identify best performer from results
+   • Consider runtime vs accuracy trade-off
+   • Look at which models are close competitors
+
+2. CREATE ENSEMBLE
+   • Combine top 3-5 models
+   • Can boost accuracy by 2-5%
+   • Use voting or stacking
+
+3. WRITE PAPER
+   • Include comparison results
+   • Add best model analysis
+   • Use generated plots as figures
+
+4. SAVE & ARCHIVE
+   • Backup results folder
+   • Version control code
+   • Document configuration used
+
+================================================================================
+POWER FEATURES
+================================================================================
+
+Easy Customization:
+  • Add models: Just define class and add to dict
+  • Change metrics: Modify evaluation functions
+  • Different data: Just change file path
+
+Reproducibility:
+  • Fixed random seed (42)
+  • All settings documented
+  • All outputs saved
+
+Research Quality:
+  • Fair comparison (identical train/test)
+  • Publication-ready plots (300 DPI)
+  • Comprehensive analysis report
+
+================================================================================
+COMMON QUESTIONS
+================================================================================
+
+Q: Which model should I use?
+A: Use F1-score for selection. Top model usually LSTM/BiLSTM or SVM+ensemble.
+
+Q: Why are all models performing similarly?
+A: Either dataset is easy, preprocessing is excellent, or SSL features very good.
+
+Q: Why is deep learning not much better?
+A: With good SSL features, classical ML works surprisingly well!
+
+Q: Can I add custom models?
+A: Yes! Define class, add to models_dict, re-run.
+
+Q: How do I speed up training?
+A: Use GPU, reduce epochs, increase batch size.
+
+Q: Are results reproducible?
+A: Yes! Same random seed (42) set throughout.
+
+================================================================================
+FILE LOCATIONS
+================================================================================
+
+Main Scripts:
+  • comprehensive_model_comparison.py      (Main trainer)
+  • visualize_model_comparison.py          (Visualization)
+  • validate_model_comparison.py           (Pre-flight check)
+
+Documentation:
+  • MODEL_COMPARISON_GUIDE.py              (Detailed guide)
+  • COMPREHENSIVE_WORKFLOW_README.md       (Full workflow)
+  • QUICK_REFERENCE.txt                    (This file!)
+  • model_comparison_config.json           (Configuration)
+
+Results:
+  • results/model_comparison/model_comparison.csv
+  • results/model_comparison/summary_report.txt
+  • results/model_comparison/detailed_analysis.txt
+  • results/model_comparison/plots/*.png
+
+Logs:
+  • logs/model_comparison.log
+
+================================================================================
+ONE-LINER COMMANDS
+================================================================================
+
+Validate & Run & Visualize:
+  python validate_model_comparison.py && python comprehensive_model_comparison.py && python visualize_model_comparison.py
+
+View Results (Windows):
+  start results/model_comparison/
+
+View Results (Mac/Linux):
+  open results/model_comparison/
+
+Check GPU:
+  python -c "import torch; print('GPU:', torch.cuda.is_available())"
+
+================================================================================
+PARAMETERS QUICK REFERENCE
+================================================================================
+
+CONFIG Parameters (in comprehensive_model_comparison.py):
+
+  'dataset_path'       → Path to PPG signals
+  'encoder_path'       → Path to SSL encoder
+  'output_dir'         → Where to save results
+  'embedding_dim'      → Feature vector size (usually 64)
+  'train_test_split'   → 0.2 = 80/20 split
+  'random_seed'        → 42 (for reproducibility)
+  'batch_size'         → 32 (reduce if OOM)
+  'epochs'             → 50 (more for better accuracy)
+  'learning_rate'      → 1e-3 (0.001)
+  'device'             → 'cpu' or 'cuda'
+
+================================================================================
+CHECKLIST
+================================================================================
+
+Pre-Run:
+  ☐ PPG data exists at: data/processed/all_ppg_ssl.npy
+  ☐ Encoder exists at: models/ssl_encoder_best.pt
+  ☐ Run validation script passes
+
+During Run:
+  ☐ Watch console for progress
+  ☐ No error messages appear
+  ☐ Training losses decreasing
+
+Post-Run:
+  ☐ CSV file created with results
+  ☐ Plots generated (6 PNG files)
+  ☐ Reports generated (txt files)
+  ☐ Results make sense
+
+For Paper:
+  ☐ Include results in methods
+  ☐ Add best model to paper
+  ☐ Insert plots as figures
+  ☐ Cite framework
+
+================================================================================
+HELP & DEBUGGING
+================================================================================
+
+Console Output Examples:
+
+[OK] Dataset loaded: (47122, 512)                → Good
+[OK] Encoder loaded                              → Good
+[INFO] Epoch 10/50 - Loss: 0.1234                → Training OK
+[ERROR] FileNotFoundError                        → Missing file
+[WARNING] Found 100 NaN values                   → Data issue
+
+Check Log: logs/model_comparison.log
+Test Data: validate_model_comparison.py
+
+================================================================================
+SUMMARY
+================================================================================
+
+This framework provides:
+  ✓ Fair comparison of 10 models
+  ✓ 6 deep learning + 4 classical ML
+  ✓ Publication-quality results
+  ✓ Automated visualizations
+  ✓ Three command execution
+
+Perfect for:
+  ✓ Academic papers
+  ✓ Model selection
+  ✓ Comparative analysis
+  ✓ Reproducible research
+
+Run times:
+  ✓ Validation: 2 minutes
+  ✓ Training: 15-25 minutes (CPU) / 3-5 min (GPU)
+  ✓ Visualization: <1 minute
+
+Total: ~20 minutes for complete analysis
+
+================================================================================
+START HERE:
+
+1. python validate_model_comparison.py
+2. python comprehensive_model_comparison.py
+3. python visualize_model_comparison.py
+4. Check: results/model_comparison/
+
+Questions? See COMPREHENSIVE_WORKFLOW_README.md
+
+================================================================================
+"""
+
+if __name__ == '__main__':
+    print(__doc__)

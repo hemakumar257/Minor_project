@@ -1,0 +1,10 @@
+RESULTS
+========================================================================
+
+This experiment evaluated deep and classical models for MDI-based binary classification using aligned SSL embeddings from PPG windows. A fixed 70/15/15 split, train-only normalization, and a shared test set were used to ensure strict comparability and leakage control.
+
+Overall, ResNet1D (Raw) achieved the highest performance (Accuracy=0.9699, F1=0.9700). Among embedding-based models, BiLSTM yielded the strongest F1-score (0.7144).
+
+Across embedding models, BiLSTM, CNN + LSTM, and GRU formed the top-performing group, while SVM (rbf) and KNN were competitive among classical approaches. Transformer and Naive Bayes showed comparatively lower F1 in this configuration.
+
+Group-level analysis shows higher mean F1 for deep models than classical models (Deep=0.7612, Classical=0.6738). Raw baselines remained strongest; ResNet1D (Raw) exceeded the best embedding model by DeltaF1=-0.2556.

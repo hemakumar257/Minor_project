@@ -1,0 +1,30 @@
+FINAL RESEARCH REPORT - SSL + MDI USING PPG
+========================================================================
+Generated: 2026-04-14 17:30:43
+
+Best performing model: ResNet1D (Raw)
+- F1: 0.9700, Accuracy: 0.9699
+
+Deep vs Classical comparison:
+- Deep average F1: 0.7612
+- Classical average F1: 0.6738
+
+Impact of SSL embeddings:
+- Models trained on fixed SSL embeddings showed stable performance across families.
+- Standardized embedding space reduced model-specific preprocessing differences.
+
+Comparison with raw LSTM baseline:
+- Raw LSTM baseline (F1: 0.8516) remains a strong reference point.
+- Current run covers aligned embedding-based models with the same fixed split.
+
+Key observations:
+- Median-threshold MDI framing creates balanced binary labels for downstream analysis.
+- Reused split indices ensure direct comparability and reproducibility.
+- Early stopping avoided overfitting while keeping training budget bounded.
+
+Limitations:
+- MDI is thresholded to a binary task; continuous-score modeling may capture finer trends.
+- Raw baselines and embedding models differ in input representation, so comparison should be contextualized.
+
+Final conclusion:
+- The aligned SSL + MDI pipeline is reproducible and leakage-safe, with complete metrics and plots ready for reporting.

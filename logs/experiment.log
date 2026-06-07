@@ -1,0 +1,331 @@
+2026-04-10 18:38:09,550 - INFO - Logging initialized.
+2026-04-10 18:38:09,551 - INFO - Using device: cpu
+2026-04-10 18:38:09,551 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:38:09,554 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:38:09,555 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:38:09,555 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:38:09,556 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:38:09,578 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:38:09,584 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:38:09,585 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:38:09,630 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:38:09,640 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:38:09,644 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 18:38:14,946 - INFO - Logging initialized.
+2026-04-10 18:38:14,946 - INFO - Using device: cpu
+2026-04-10 18:38:14,947 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:38:14,949 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:38:14,950 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:38:14,950 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:38:14,951 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:38:14,975 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:38:14,979 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:38:14,979 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:38:15,088 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:38:15,098 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:38:15,105 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 18:43:23,357 - INFO - Logging initialized.
+2026-04-10 18:43:23,357 - INFO - Using device: cpu
+2026-04-10 18:43:23,358 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:43:23,360 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:43:23,360 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:43:23,361 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:43:23,361 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:43:23,381 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:43:23,385 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:43:23,385 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:43:23,427 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:43:23,436 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:43:23,438 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 18:43:27,477 - INFO - Logging initialized.
+2026-04-10 18:43:27,477 - INFO - Using device: cpu
+2026-04-10 18:43:27,478 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:43:27,481 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:43:27,481 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:43:27,482 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:43:27,483 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:43:27,507 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:43:27,511 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:43:27,511 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:43:27,598 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:43:27,607 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:43:27,614 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 18:51:31,273 - INFO - Logging initialized.
+2026-04-10 18:51:31,274 - INFO - Using device: cpu
+2026-04-10 18:51:31,274 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:51:31,275 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:51:31,276 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:51:31,276 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:51:31,277 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:51:31,298 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:51:31,303 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:51:31,303 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:51:31,347 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:51:31,356 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:51:31,359 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 18:51:35,435 - INFO - Logging initialized.
+2026-04-10 18:51:35,436 - INFO - Using device: cpu
+2026-04-10 18:51:35,436 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 18:51:35,439 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 18:51:35,440 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 18:51:35,441 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 18:51:35,442 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 18:51:35,465 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 18:51:35,469 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 18:51:35,470 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 18:51:35,516 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 18:51:35,525 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 18:51:35,529 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 19:35:10,558 - INFO - Logging initialized.
+2026-04-10 19:35:10,559 - INFO - Using device: cpu
+2026-04-10 19:35:10,559 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 19:35:10,561 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 19:35:10,561 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 19:35:10,561 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 19:35:10,562 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 19:35:10,582 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 19:35:10,585 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 19:35:10,585 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 19:35:10,631 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 19:35:10,641 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 19:35:10,648 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 19:35:14,939 - INFO - Logging initialized.
+2026-04-10 19:35:14,939 - INFO - Using device: cpu
+2026-04-10 19:35:14,940 - INFO - Opening HDF5: data/processed\bp_assessment_processed.h5
+2026-04-10 19:35:14,942 - INFO -  - Loaded 6 signals from bp_assessment_processed.h5 (train)
+2026-04-10 19:35:14,944 - INFO -  - Loaded 2 signals from bp_assessment_processed.h5 (val)
+2026-04-10 19:35:14,945 - INFO - Opening HDF5: data/processed\ppg_dalia_processed.h5
+2026-04-10 19:35:14,950 - INFO - Opening HDF5: data/processed\vitaldb_processed.h5
+2026-04-10 19:35:14,981 - INFO -  - Loaded 762 signals from vitaldb_processed.h5 (train)
+2026-04-10 19:35:14,984 - INFO -  - Loaded 103 signals from vitaldb_processed.h5 (val)
+2026-04-10 19:35:14,985 - INFO - Opening HDF5: data/processed\wesad_processed.h5
+2026-04-10 19:35:15,030 - INFO -  - Loaded 1767 signals from wesad_processed.h5 (train)
+2026-04-10 19:35:15,039 - INFO -  - Loaded 367 signals from wesad_processed.h5 (val)
+2026-04-10 19:35:15,044 - INFO - SSL Dataset initialized with 1000 windows.
+2026-04-10 21:59:37,837 - INFO - Logging initialized.
+2026-04-10 21:59:37,844 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 21:59:37,844 - INFO - Using device: cpu
+2026-04-10 21:59:37,847 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 21:59:37,848 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 21:59:37,883 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 21:59:37,889 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 21:59:37,951 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 21:59:37,966 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 21:59:37,973 - INFO - SSL dataset: 3007 windows
+2026-04-10 21:59:37,974 - INFO - Loader created: 94 batches
+2026-04-10 21:59:39,806 - INFO - Starting SSL training...
+2026-04-10 22:00:37,181 - INFO - Logging initialized.
+2026-04-10 22:00:37,182 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 22:00:37,183 - INFO - Using device: cpu
+2026-04-10 22:00:37,185 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 22:00:37,186 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 22:00:37,216 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 22:00:37,221 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 22:00:37,277 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 22:00:37,290 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 22:00:37,295 - INFO - SSL dataset: 3007 windows
+2026-04-10 22:00:37,296 - INFO - Loader created: 94 batches
+2026-04-10 22:00:38,934 - INFO - Starting SSL training...
+2026-04-10 22:01:30,328 - INFO - Logging initialized.
+2026-04-10 22:01:30,329 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 22:01:30,329 - INFO - Using device: cpu
+2026-04-10 22:01:30,332 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 22:01:30,333 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 22:01:30,362 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 22:01:30,366 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 22:01:30,425 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 22:01:30,439 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 22:01:30,443 - INFO - SSL dataset: 3007 windows
+2026-04-10 22:01:30,444 - INFO - Loader created: 94 batches
+2026-04-10 22:01:32,178 - INFO - Starting SSL training...
+2026-04-10 22:03:04,443 - INFO - Logging initialized.
+2026-04-10 22:03:04,443 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 22:03:04,444 - INFO - Using device: cpu
+2026-04-10 22:03:04,446 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 22:03:04,449 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 22:03:04,479 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 22:03:04,484 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 22:03:04,544 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 22:03:04,557 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 22:03:04,565 - INFO - SSL dataset: 3007 windows
+2026-04-10 22:03:04,566 - INFO - Loader created: 94 batches
+2026-04-10 22:03:06,362 - INFO - Starting SSL training...
+2026-04-10 22:04:49,481 - INFO - Logging initialized.
+2026-04-10 22:04:49,482 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 22:04:49,482 - INFO - Using device: cpu
+2026-04-10 22:04:49,485 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 22:04:49,486 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 22:04:49,517 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 22:04:49,522 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 22:04:49,585 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 22:04:49,598 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 22:04:49,609 - INFO - SSL dataset: 3007 windows
+2026-04-10 22:04:49,610 - INFO - Loader created: 94 batches
+2026-04-10 22:04:51,306 - INFO - Starting SSL training...
+2026-04-10 22:05:06,538 - INFO - Epoch 1/50 - Loss: 3.0293
+2026-04-10 22:05:21,315 - INFO - Epoch 2/50 - Loss: 2.8011
+2026-04-10 22:05:36,501 - INFO - Epoch 3/50 - Loss: 2.7250
+2026-04-10 22:05:51,329 - INFO - Epoch 4/50 - Loss: 2.6945
+2026-04-10 22:06:06,187 - INFO - Epoch 5/50 - Loss: 2.6696
+2026-04-10 22:06:21,238 - INFO - Epoch 6/50 - Loss: 2.6625
+2026-04-10 22:06:36,352 - INFO - Epoch 7/50 - Loss: 2.6438
+2026-04-10 22:06:51,048 - INFO - Epoch 8/50 - Loss: 2.6629
+2026-04-10 22:07:06,206 - INFO - Epoch 9/50 - Loss: 2.6397
+2026-04-10 22:07:21,763 - INFO - Epoch 10/50 - Loss: 2.6356
+2026-04-10 22:07:36,635 - INFO - Epoch 11/50 - Loss: 2.6251
+2026-04-10 22:07:52,530 - INFO - Epoch 12/50 - Loss: 2.6100
+2026-04-10 22:08:08,670 - INFO - Epoch 13/50 - Loss: 2.6054
+2026-04-10 22:08:25,938 - INFO - Epoch 14/50 - Loss: 2.5987
+2026-04-10 22:08:42,352 - INFO - Epoch 15/50 - Loss: 2.5942
+2026-04-10 22:09:00,185 - INFO - Epoch 16/50 - Loss: 2.5883
+2026-04-10 22:09:17,550 - INFO - Epoch 17/50 - Loss: 2.5939
+2026-04-10 22:09:35,673 - INFO - Epoch 18/50 - Loss: 2.5904
+2026-04-10 22:09:53,203 - INFO - Epoch 19/50 - Loss: 2.5806
+2026-04-10 22:10:11,423 - INFO - Epoch 20/50 - Loss: 2.5791
+2026-04-10 22:10:27,569 - INFO - Epoch 21/50 - Loss: 2.5822
+2026-04-10 22:10:44,678 - INFO - Epoch 22/50 - Loss: 2.5719
+2026-04-10 22:10:58,454 - INFO - Logging initialized.
+2026-04-10 22:10:58,454 - INFO - Config: {'batch_size': 32, 'lr': 0.001, 'epochs': 50, 'warmup_epochs': 5, 'device': 'cpu'}
+2026-04-10 22:10:58,454 - INFO - Using device: cpu
+2026-04-10 22:10:58,483 - INFO - Loaded 6 from bp_assessment_processed.h5 (train)
+2026-04-10 22:10:58,484 - INFO - Loaded 2 from bp_assessment_processed.h5 (val)
+2026-04-10 22:10:58,514 - INFO - Loaded 762 from vitaldb_processed.h5 (train)
+2026-04-10 22:10:58,519 - INFO - Loaded 103 from vitaldb_processed.h5 (val)
+2026-04-10 22:10:58,577 - INFO - Loaded 1767 from wesad_processed.h5 (train)
+2026-04-10 22:10:58,590 - INFO - Loaded 367 from wesad_processed.h5 (val)
+2026-04-10 22:10:58,593 - INFO - SSL dataset: 3007 windows
+2026-04-10 22:10:58,594 - INFO - Loader created: 94 batches
+2026-04-10 22:11:00,817 - INFO - Starting SSL training...
+2026-04-10 22:11:02,474 - INFO - Epoch 23/50 - Loss: 2.5550
+2026-04-10 22:11:24,289 - INFO - Epoch 1/50 - Loss: 2.6504
+2026-04-10 22:11:26,217 - INFO - Epoch 24/50 - Loss: 2.5500
+2026-04-10 22:11:47,593 - INFO - Epoch 2/50 - Loss: 2.4722
+2026-04-10 22:11:49,286 - INFO - Epoch 25/50 - Loss: 2.5501
+2026-04-10 22:12:07,414 - INFO - Epoch 3/50 - Loss: 2.4244
+2026-04-10 22:12:09,610 - INFO - Epoch 26/50 - Loss: 2.5572
+2026-04-10 22:12:31,403 - INFO - Epoch 4/50 - Loss: 2.4066
+2026-04-10 22:12:33,957 - INFO - Epoch 27/50 - Loss: 2.5401
+2026-04-10 22:12:56,972 - INFO - Epoch 5/50 - Loss: 2.4042
+2026-04-10 22:13:00,005 - INFO - Epoch 28/50 - Loss: 2.5321
+2026-04-10 22:13:23,299 - INFO - Epoch 6/50 - Loss: 2.3943
+2026-04-10 22:13:26,004 - INFO - Epoch 29/50 - Loss: 2.5321
+2026-04-10 22:13:50,645 - INFO - Epoch 7/50 - Loss: 2.3819
+2026-04-10 22:13:53,817 - INFO - Epoch 30/50 - Loss: 2.5232
+2026-04-10 22:14:16,953 - INFO - Epoch 8/50 - Loss: 2.3854
+2026-04-10 22:14:19,827 - INFO - Epoch 31/50 - Loss: 2.5229
+2026-04-10 22:14:42,710 - INFO - Epoch 9/50 - Loss: 2.3740
+2026-04-10 22:14:46,743 - INFO - Epoch 32/50 - Loss: 2.5094
+2026-04-10 22:15:08,449 - INFO - Epoch 10/50 - Loss: 2.3535
+2026-04-10 22:15:12,294 - INFO - Epoch 33/50 - Loss: 2.5053
+2026-04-10 22:15:35,405 - INFO - Epoch 11/50 - Loss: 2.3641
+2026-04-10 22:15:39,397 - INFO - Epoch 34/50 - Loss: 2.5170
+2026-04-10 22:15:59,591 - INFO - Epoch 12/50 - Loss: 2.3535
+2026-04-10 22:16:03,307 - INFO - Epoch 35/50 - Loss: 2.5051
+2026-04-10 22:16:23,421 - INFO - Epoch 13/50 - Loss: 2.3506
+2026-04-10 22:16:26,866 - INFO - Epoch 36/50 - Loss: 2.4999
+2026-04-10 22:16:46,313 - INFO - Epoch 14/50 - Loss: 2.3527
+2026-04-10 22:16:50,113 - INFO - Epoch 37/50 - Loss: 2.5051
+2026-04-10 22:17:09,589 - INFO - Epoch 15/50 - Loss: 2.3431
+2026-04-10 22:17:13,160 - INFO - Epoch 38/50 - Loss: 2.4896
+2026-04-10 22:17:33,033 - INFO - Epoch 16/50 - Loss: 2.3426
+2026-04-10 22:17:36,562 - INFO - Epoch 39/50 - Loss: 2.4995
+2026-04-10 22:17:56,211 - INFO - Epoch 17/50 - Loss: 2.3355
+2026-04-10 22:18:00,013 - INFO - Epoch 40/50 - Loss: 2.4932
+2026-04-10 22:18:19,450 - INFO - Epoch 18/50 - Loss: 2.3375
+2026-04-10 22:18:23,277 - INFO - Epoch 41/50 - Loss: 2.4897
+2026-04-10 22:18:44,215 - INFO - Epoch 19/50 - Loss: 2.3291
+2026-04-10 22:18:48,166 - INFO - Epoch 42/50 - Loss: 2.4872
+2026-04-10 22:19:07,242 - INFO - Epoch 20/50 - Loss: 2.3235
+2026-04-10 22:19:11,227 - INFO - Epoch 43/50 - Loss: 2.4830
+2026-04-10 22:19:30,193 - INFO - Epoch 21/50 - Loss: 2.3253
+2026-04-10 22:19:34,686 - INFO - Epoch 44/50 - Loss: 2.4850
+2026-04-10 22:19:53,524 - INFO - Epoch 22/50 - Loss: 2.3240
+2026-04-10 22:19:58,205 - INFO - Epoch 45/50 - Loss: 2.4792
+2026-04-10 22:20:17,056 - INFO - Epoch 23/50 - Loss: 2.3281
+2026-04-10 22:20:22,690 - INFO - Epoch 46/50 - Loss: 2.4811
+2026-04-10 22:20:41,823 - INFO - Epoch 24/50 - Loss: 2.3223
+2026-04-10 22:20:47,323 - INFO - Epoch 47/50 - Loss: 2.4820
+2026-04-10 22:21:05,359 - INFO - Epoch 25/50 - Loss: 2.3157
+2026-04-10 22:21:11,129 - INFO - Epoch 48/50 - Loss: 2.4852
+2026-04-10 22:21:28,810 - INFO - Epoch 26/50 - Loss: 2.3155
+2026-04-10 22:21:35,041 - INFO - Epoch 49/50 - Loss: 2.4765
+2026-04-10 22:21:52,462 - INFO - Epoch 27/50 - Loss: 2.3158
+2026-04-10 22:21:58,620 - INFO - Epoch 50/50 - Loss: 2.4827
+2026-04-10 22:22:00,563 - INFO - Loss curve saved to evaluation/ssl_loss_curve.png
+2026-04-10 22:22:16,540 - INFO - Epoch 28/50 - Loss: 2.3046
+2026-04-10 22:22:37,042 - INFO - Epoch 29/50 - Loss: 2.3052
+2026-04-10 22:22:56,020 - INFO - Epoch 30/50 - Loss: 2.3023
+2026-04-10 22:23:15,139 - INFO - Epoch 31/50 - Loss: 2.3040
+2026-04-10 22:23:34,052 - INFO - Epoch 32/50 - Loss: 2.3043
+2026-04-10 22:23:56,373 - INFO - Epoch 33/50 - Loss: 2.2981
+2026-04-10 22:24:15,915 - INFO - Epoch 34/50 - Loss: 2.2967
+2026-04-10 22:24:34,110 - INFO - Epoch 35/50 - Loss: 2.2953
+2026-04-10 22:24:52,172 - INFO - Epoch 36/50 - Loss: 2.2960
+2026-04-10 22:25:10,442 - INFO - Epoch 37/50 - Loss: 2.2963
+2026-04-10 22:25:25,681 - INFO - Epoch 38/50 - Loss: 2.2940
+2026-04-10 22:25:40,827 - INFO - Epoch 39/50 - Loss: 2.2940
+2026-04-10 22:25:55,643 - INFO - Epoch 40/50 - Loss: 2.2923
+2026-04-10 22:26:10,532 - INFO - Epoch 41/50 - Loss: 2.2941
+2026-04-10 22:26:25,492 - INFO - Epoch 42/50 - Loss: 2.2888
+2026-04-10 22:26:40,679 - INFO - Epoch 43/50 - Loss: 2.2891
+2026-04-10 22:26:55,502 - INFO - Epoch 44/50 - Loss: 2.2884
+2026-04-10 22:27:10,368 - INFO - Epoch 45/50 - Loss: 2.2857
+2026-04-10 22:27:25,185 - INFO - Epoch 46/50 - Loss: 2.2873
+2026-04-10 22:27:40,183 - INFO - Epoch 47/50 - Loss: 2.2873
+2026-04-10 22:27:55,333 - INFO - Epoch 48/50 - Loss: 2.2860
+2026-04-10 22:28:10,286 - INFO - Epoch 49/50 - Loss: 2.2864
+2026-04-10 22:28:25,091 - INFO - Epoch 50/50 - Loss: 2.2864
+2026-04-10 22:28:25,413 - INFO - Loss curve saved to evaluation/ssl_loss_curve.png
+2026-04-10 22:36:38,233 - INFO - Logging initialized.
+2026-04-10 22:36:38,234 - INFO - Device: cpu
+2026-04-10 22:36:38,234 - INFO - Loading pretrained encoder...
+2026-04-10 22:36:40,007 - INFO - Loaded wesad (train): (1767, 512)
+2026-04-10 22:36:40,036 - INFO - Loaded vitaldb (train): (762, 512)
+2026-04-10 22:36:40,038 - INFO - Loaded bp_assessment (train): (6, 512)
+2026-04-10 22:36:40,043 - INFO - Total samples: 2535
+2026-04-10 22:36:40,059 - INFO - Loaded wesad (val): (367, 512)
+2026-04-10 22:36:40,065 - INFO - Loaded vitaldb (val): (103, 512)
+2026-04-10 22:36:40,068 - INFO - Loaded bp_assessment (val): (2, 512)
+2026-04-10 22:36:40,069 - INFO - Total samples: 472
+2026-04-10 22:36:40,070 - INFO - Train batches: 159, Val batches: 30
+2026-04-10 22:36:40,070 - INFO - Starting multi-task training...
+2026-04-10 22:36:48,789 - INFO - Epoch 1/50 - Total: 40.8001 | SBP: 30.5088 | DBP: 10.0232 | Stress: 0.5364 | Activity: 0.0000
+2026-04-10 22:36:56,993 - INFO - Epoch 2/50 - Total: 39.5119 | SBP: 29.6955 | DBP: 9.5609 | Stress: 0.5108 | Activity: 0.0000
+2026-04-10 22:37:05,449 - INFO - Epoch 3/50 - Total: 38.1475 | SBP: 28.7282 | DBP: 9.1812 | Stress: 0.4761 | Activity: 0.0000
+2026-04-10 22:37:14,145 - INFO - Epoch 4/50 - Total: 37.0935 | SBP: 27.9934 | DBP: 8.8692 | Stress: 0.4618 | Activity: 0.0000
+2026-04-10 22:37:22,513 - INFO - Epoch 5/50 - Total: 35.7896 | SBP: 27.3261 | DBP: 8.2389 | Stress: 0.4493 | Activity: 0.0000
+2026-04-10 22:37:30,375 - INFO - Epoch 6/50 - Total: 34.2786 | SBP: 25.9003 | DBP: 8.1603 | Stress: 0.4359 | Activity: 0.0000
+2026-04-10 22:37:38,915 - INFO - Epoch 7/50 - Total: 33.5702 | SBP: 25.4253 | DBP: 7.9302 | Stress: 0.4295 | Activity: 0.0000
+2026-04-10 22:37:47,447 - INFO - Epoch 8/50 - Total: 31.8275 | SBP: 24.5141 | DBP: 7.1004 | Stress: 0.4261 | Activity: 0.0000
+2026-04-10 22:37:55,937 - INFO - Epoch 9/50 - Total: 30.0370 | SBP: 23.2178 | DBP: 6.6104 | Stress: 0.4175 | Activity: 0.0000
+2026-04-10 22:38:04,484 - INFO - Epoch 10/50 - Total: 29.0973 | SBP: 22.6165 | DBP: 6.2711 | Stress: 0.4194 | Activity: 0.0000
+2026-04-10 22:38:12,774 - INFO - Epoch 11/50 - Total: 29.2153 | SBP: 22.7653 | DBP: 6.2499 | Stress: 0.4002 | Activity: 0.0000
+2026-04-10 22:38:21,476 - INFO - Epoch 12/50 - Total: 27.7481 | SBP: 21.2849 | DBP: 6.2618 | Stress: 0.4027 | Activity: 0.0000
+2026-04-10 22:38:29,606 - INFO - Epoch 13/50 - Total: 26.7742 | SBP: 20.8674 | DBP: 5.7067 | Stress: 0.4001 | Activity: 0.0000
+2026-04-10 22:38:37,966 - INFO - Epoch 14/50 - Total: 25.1053 | SBP: 19.4692 | DBP: 5.4444 | Stress: 0.3834 | Activity: 0.0000
+2026-04-10 22:38:46,519 - INFO - Epoch 15/50 - Total: 23.9585 | SBP: 18.6738 | DBP: 5.0852 | Stress: 0.3991 | Activity: 0.0000
+2026-04-10 22:38:56,999 - INFO - Epoch 16/50 - Total: 22.5667 | SBP: 17.7783 | DBP: 4.5929 | Stress: 0.3910 | Activity: 0.0000
+2026-04-10 22:39:05,054 - INFO - Epoch 17/50 - Total: 21.7592 | SBP: 16.8455 | DBP: 4.7157 | Stress: 0.3961 | Activity: 0.0000
+2026-04-10 22:39:13,323 - INFO - Epoch 18/50 - Total: 21.2490 | SBP: 16.4121 | DBP: 4.6456 | Stress: 0.3826 | Activity: 0.0000
+2026-04-10 22:39:21,379 - INFO - Epoch 19/50 - Total: 18.4214 | SBP: 14.6951 | DBP: 3.5395 | Stress: 0.3735 | Activity: 0.0000
+2026-04-10 22:39:29,534 - INFO - Epoch 20/50 - Total: 18.9477 | SBP: 14.7581 | DBP: 4.0023 | Stress: 0.3746 | Activity: 0.0000
+2026-04-10 22:39:37,830 - INFO - Epoch 21/50 - Total: 18.7150 | SBP: 14.7536 | DBP: 3.7706 | Stress: 0.3814 | Activity: 0.0000
+2026-04-10 22:39:45,935 - INFO - Epoch 22/50 - Total: 15.0285 | SBP: 12.2067 | DBP: 2.6259 | Stress: 0.3918 | Activity: 0.0000
+2026-04-10 22:39:54,026 - INFO - Epoch 23/50 - Total: 19.9981 | SBP: 15.1545 | DBP: 4.6546 | Stress: 0.3780 | Activity: 0.0000
+2026-04-10 22:40:01,977 - INFO - Epoch 24/50 - Total: 15.2159 | SBP: 11.8399 | DBP: 3.1845 | Stress: 0.3831 | Activity: 0.0000
+2026-04-10 22:40:10,222 - INFO - Epoch 25/50 - Total: 16.7774 | SBP: 13.8919 | DBP: 2.7030 | Stress: 0.3649 | Activity: 0.0000
+2026-04-10 22:40:18,875 - INFO - Epoch 26/50 - Total: 14.7046 | SBP: 11.4242 | DBP: 3.0988 | Stress: 0.3630 | Activity: 0.0000
+2026-04-10 22:40:27,071 - INFO - Epoch 27/50 - Total: 13.6765 | SBP: 11.3499 | DBP: 2.1453 | Stress: 0.3628 | Activity: 0.0000
+2026-04-10 22:40:35,847 - INFO - Epoch 28/50 - Total: 11.9345 | SBP: 9.3724 | DBP: 2.3844 | Stress: 0.3554 | Activity: 0.0000
+2026-04-10 22:40:44,374 - INFO - Epoch 29/50 - Total: 12.7962 | SBP: 10.2815 | DBP: 2.3373 | Stress: 0.3549 | Activity: 0.0000
+2026-04-10 22:40:53,100 - INFO - Epoch 30/50 - Total: 13.8069 | SBP: 10.4016 | DBP: 3.2244 | Stress: 0.3619 | Activity: 0.0000
+2026-04-10 22:41:02,053 - INFO - Epoch 31/50 - Total: 13.4065 | SBP: 10.6367 | DBP: 2.5865 | Stress: 0.3666 | Activity: 0.0000
+2026-04-10 22:41:10,640 - INFO - Epoch 32/50 - Total: 12.6857 | SBP: 10.1041 | DBP: 2.3999 | Stress: 0.3634 | Activity: 0.0000
+2026-04-10 22:41:19,304 - INFO - Epoch 33/50 - Total: 11.8967 | SBP: 9.4757 | DBP: 2.2454 | Stress: 0.3512 | Activity: 0.0000
+2026-04-10 22:41:27,918 - INFO - Epoch 34/50 - Total: 12.4668 | SBP: 9.6781 | DBP: 2.6067 | Stress: 0.3638 | Activity: 0.0000
+2026-04-10 22:41:36,631 - INFO - Epoch 35/50 - Total: 12.1777 | SBP: 9.4186 | DBP: 2.5778 | Stress: 0.3626 | Activity: 0.0000
+2026-04-10 22:41:45,355 - INFO - Epoch 36/50 - Total: 10.7845 | SBP: 8.0930 | DBP: 2.5122 | Stress: 0.3587 | Activity: 0.0000
+2026-04-10 22:41:54,025 - INFO - Epoch 37/50 - Total: 12.3456 | SBP: 9.7615 | DBP: 2.4100 | Stress: 0.3484 | Activity: 0.0000
+2026-04-10 22:42:02,695 - INFO - Epoch 38/50 - Total: 10.3687 | SBP: 8.2045 | DBP: 1.9911 | Stress: 0.3461 | Activity: 0.0000
+2026-04-10 22:42:11,856 - INFO - Epoch 39/50 - Total: 9.3451 | SBP: 7.4889 | DBP: 1.6800 | Stress: 0.3525 | Activity: 0.0000
+2026-04-10 22:42:20,432 - INFO - Epoch 40/50 - Total: 10.3537 | SBP: 7.9097 | DBP: 2.2691 | Stress: 0.3498 | Activity: 0.0000
